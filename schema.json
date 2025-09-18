@@ -1,0 +1,286 @@
+{
+  "fitness": {
+    "Uid": {
+      "nonNull": 307085,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "6751041477"
+      ]
+    },
+    "Sid": {
+      "nonNull": 307085,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "791928427",
+        "xiaomiwear_app",
+        "xiaomiwear_app_manually"
+      ]
+    },
+    "Key": {
+      "nonNull": 307085,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "steps",
+        "calories",
+        "heart_rate",
+        "intensity",
+        "valid_stand"
+      ]
+    },
+    "Time": {
+      "nonNull": 307085,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "1758108360",
+        "1758108300",
+        "1758108240",
+        "1758108180",
+        "1758108120"
+      ]
+    },
+    "Value": {
+      "nonNull": 307085,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "{\"time\":1758108360,\"steps\":7,\"distance\":5,\"calories\":1}",
+        "{\"time\":1758108360,\"calories\":1}",
+        "{\"time\":1758108300,\"calories\":3}",
+        "{\"time\":1758108300,\"steps\":11,\"distance\":12,\"calories\":3}",
+        "{\"time\":1758108240,\"calories\":2}"
+      ]
+    },
+    "UpdateTime": {
+      "nonNull": 307085,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "1758108453",
+        "1758108454",
+        "1758108452",
+        "1758108455",
+        "1758108449"
+      ]
+    }
+  },
+  "aggregated": {
+    "Uid": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "6751041477"
+      ]
+    },
+    "Sid": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "791928427",
+        "default"
+      ]
+    },
+    "Tag": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "daily_report",
+        "daily_mark",
+        "daily_fitness"
+      ]
+    },
+    "Key": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "stress",
+        "valid_stand",
+        "steps",
+        "spo2",
+        "sleep"
+      ]
+    },
+    "Time": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "1725062400",
+        "1725148800",
+        "1725235200",
+        "1725321600",
+        "1725408000"
+      ]
+    },
+    "Value": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "{\"avg_stress\":29,\"max_stress\":35,\"min_stress\":21,\"stress_scale\":{\"mild\":5,\"moderate\":0,\"relax\":2,\"severe\":0}}",
+        "{\"avg_stress\":29,\"max_stress\":29,\"min_stress\":29,\"stress_scale\":{\"mild\":1,\"moderate\":0,\"relax\":0,\"severe\":0}}",
+        "{\"avg_stress\":38,\"max_stress\":40,\"min_stress\":37,\"stress_scale\":{\"mild\":2,\"moderate\":0,\"relax\":0,\"severe\":0}}",
+        "{\"avg_stress\":37,\"max_stress\":37,\"min_stress\":37,\"stress_scale\":{\"mild\":1,\"moderate\":0,\"relax\":0,\"severe\":0}}",
+        "{\"avg_stress\":28,\"max_stress\":28,\"min_stress\":28,\"stress_scale\":{\"mild\":1,\"moderate\":0,\"relax\":0,\"severe\":0}}"
+      ]
+    },
+    "UpdateTime": {
+      "nonNull": 5135,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "1732834218",
+        "1732834217",
+        "1733216461",
+        "1733216459",
+        "1733216458"
+      ]
+    }
+  },
+  "sport_record": {
+    "Uid": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "6751041477"
+      ]
+    },
+    "Sid": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "791928427",
+        "xiaomiwear_app"
+      ]
+    },
+    "Key": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "free_training",
+        "high_interval_training",
+        "outdoor_running",
+        "outdoor_walking",
+        "badminton"
+      ]
+    },
+    "Time": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "1725008002",
+        "1725008683",
+        "1725095061",
+        "1725148118",
+        "1725356637"
+      ]
+    },
+    "Category": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "free_training",
+        "high_interval_training",
+        "running",
+        "walking",
+        "badminton"
+      ]
+    },
+    "Value": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "{\"avg_hrm\":98,\"calories\":17,\"duration\":444,\"end_time\":1725008452,\"hrm_aerobic_duration\":0,\"hrm_anaerobic_duration\":0,\"hr",
+        "{\"avg_hrm\":122,\"calories\":83,\"duration\":1229,\"end_time\":1725009911,\"hrm_aerobic_duration\":372,\"hrm_anaerobic_duration\":2",
+        "{\"avg_hrm\":113,\"calories\":160,\"duration\":2384,\"end_time\":1725097443,\"hrm_aerobic_duration\":397,\"hrm_anaerobic_duration\":",
+        "{\"avg_hrm\":157,\"calories\":165,\"distance\":3656,\"duration\":1685,\"end_time\":1725149801,\"entityEndTime\":1725149801,\"entityOf",
+        "{\"avg_hrm\":104,\"calories\":76,\"duration\":1500,\"end_time\":1725358136,\"hrm_aerobic_duration\":84,\"hrm_anaerobic_duration\":0,"
+      ]
+    },
+    "UpdateTime": {
+      "nonNull": 79,
+      "nulls": 0,
+      "nullRate": 0,
+      "types": [
+        "string"
+      ],
+      "samples": [
+        "1725010026",
+        "1725097486",
+        "1725151833",
+        "1725358209",
+        "1725443284"
+      ]
+    }
+  }
+}

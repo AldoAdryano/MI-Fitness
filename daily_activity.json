@@ -1,0 +1,2795 @@
+[
+  {
+    "date": "2024-08-29",
+    "steps": 4691,
+    "distance_m": 3378,
+    "calories": 344,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-08-30",
+    "steps": 3061,
+    "distance_m": 2196,
+    "calories": 418,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-08-31",
+    "steps": 4135,
+    "distance_m": 2948,
+    "calories": 572
+  },
+  {
+    "date": "2024-09-01",
+    "steps": 8302,
+    "distance_m": 5982,
+    "calories": 713
+  },
+  {
+    "date": "2024-09-02",
+    "steps": 3438,
+    "distance_m": 2471,
+    "calories": 339
+  },
+  {
+    "date": "2024-09-03",
+    "steps": 3736,
+    "distance_m": 2676,
+    "calories": 444
+  },
+  {
+    "date": "2024-09-04",
+    "steps": 5684,
+    "distance_m": 4089,
+    "calories": 559
+  },
+  {
+    "date": "2024-09-05",
+    "steps": 2313,
+    "distance_m": 1660,
+    "calories": 221
+  },
+  {
+    "date": "2024-09-06",
+    "steps": 2712,
+    "distance_m": 1959,
+    "calories": 208
+  },
+  {
+    "date": "2024-09-07",
+    "steps": 7352,
+    "distance_m": 5295,
+    "calories": 524,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-08",
+    "steps": 1964,
+    "distance_m": 1406,
+    "calories": 173
+  },
+  {
+    "date": "2024-09-09",
+    "steps": 3605,
+    "distance_m": 2593,
+    "calories": 339
+  },
+  {
+    "date": "2024-09-10",
+    "steps": 3249,
+    "distance_m": 2336,
+    "calories": 427,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-11",
+    "steps": 2295,
+    "distance_m": 1638,
+    "calories": 266
+  },
+  {
+    "date": "2024-09-12",
+    "steps": 3158,
+    "distance_m": 2279,
+    "calories": 283,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-13",
+    "steps": 2624,
+    "distance_m": 1880,
+    "calories": 261,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-14",
+    "steps": 11662,
+    "distance_m": 8351,
+    "calories": 520,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-15",
+    "steps": 13950,
+    "distance_m": 11097,
+    "calories": 694,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-16",
+    "steps": 9861,
+    "distance_m": 7091,
+    "calories": 707,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-17",
+    "steps": 2866,
+    "distance_m": 2052,
+    "calories": 299,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-18",
+    "steps": 5121,
+    "distance_m": 3677,
+    "calories": 481,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-19",
+    "steps": 3399,
+    "distance_m": 2439,
+    "calories": 280,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-20",
+    "steps": 3987,
+    "distance_m": 2857,
+    "calories": 345,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-21",
+    "steps": 2633,
+    "distance_m": 1865,
+    "calories": 396,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-22",
+    "steps": 2651,
+    "distance_m": 1909,
+    "calories": 262,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-23",
+    "steps": 4003,
+    "distance_m": 2878,
+    "calories": 430,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-24",
+    "steps": 7295,
+    "distance_m": 5245,
+    "calories": 639,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-25",
+    "steps": 3491,
+    "distance_m": 2504,
+    "calories": 376,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-26",
+    "steps": 2806,
+    "distance_m": 2014,
+    "calories": 306
+  },
+  {
+    "date": "2024-09-27",
+    "steps": 3675,
+    "distance_m": 2653,
+    "calories": 517,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-28",
+    "steps": 6293,
+    "distance_m": 4522,
+    "calories": 480,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-29",
+    "steps": 4849,
+    "distance_m": 3463,
+    "calories": 545,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-09-30",
+    "steps": 4369,
+    "distance_m": 3091,
+    "calories": 414,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-10-01",
+    "steps": 4599,
+    "distance_m": 3296,
+    "calories": 459,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-10-02",
+    "steps": 5234,
+    "distance_m": 3770,
+    "calories": 508
+  },
+  {
+    "date": "2024-10-03",
+    "steps": 5865,
+    "distance_m": 4211,
+    "calories": 479
+  },
+  {
+    "date": "2024-10-04",
+    "steps": 4672,
+    "distance_m": 3363,
+    "calories": 372
+  },
+  {
+    "date": "2024-10-05",
+    "steps": 3487,
+    "distance_m": 2497,
+    "calories": 319
+  },
+  {
+    "date": "2024-10-06",
+    "steps": 3828,
+    "distance_m": 2759,
+    "calories": 347
+  },
+  {
+    "date": "2024-10-07",
+    "steps": 3167,
+    "distance_m": 2268,
+    "calories": 367
+  },
+  {
+    "date": "2024-10-08",
+    "steps": 3430,
+    "distance_m": 2466,
+    "calories": 358
+  },
+  {
+    "date": "2024-10-09",
+    "steps": 5524,
+    "distance_m": 3970,
+    "calories": 491,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-10-10",
+    "steps": 4465,
+    "distance_m": 3204,
+    "calories": 494
+  },
+  {
+    "date": "2024-10-11",
+    "steps": 7862,
+    "distance_m": 5637,
+    "calories": 640
+  },
+  {
+    "date": "2024-10-12",
+    "steps": 6886,
+    "distance_m": 4935,
+    "calories": 607
+  },
+  {
+    "date": "2024-10-13",
+    "steps": 3000,
+    "distance_m": 2143,
+    "calories": 326
+  },
+  {
+    "date": "2024-10-14",
+    "steps": 3878,
+    "distance_m": 2788,
+    "calories": 346
+  },
+  {
+    "date": "2024-10-15",
+    "steps": 3904,
+    "distance_m": 2806,
+    "calories": 414
+  },
+  {
+    "date": "2024-10-16",
+    "steps": 6642,
+    "distance_m": 4792,
+    "calories": 567
+  },
+  {
+    "date": "2024-10-17",
+    "steps": 4121,
+    "distance_m": 2955,
+    "calories": 474
+  },
+  {
+    "date": "2024-10-18",
+    "steps": 4727,
+    "distance_m": 3402,
+    "calories": 374
+  },
+  {
+    "date": "2024-10-19",
+    "steps": 17223,
+    "distance_m": 12911,
+    "calories": 1160,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-10-20",
+    "steps": 2429,
+    "distance_m": 1745,
+    "calories": 369
+  },
+  {
+    "date": "2024-10-21",
+    "steps": 4462,
+    "distance_m": 3199,
+    "calories": 397
+  },
+  {
+    "date": "2024-10-22",
+    "steps": 3503,
+    "distance_m": 2498,
+    "calories": 366
+  },
+  {
+    "date": "2024-10-23",
+    "steps": 4521,
+    "distance_m": 3248,
+    "calories": 444
+  },
+  {
+    "date": "2024-10-24",
+    "steps": 4118,
+    "distance_m": 2957,
+    "calories": 392
+  },
+  {
+    "date": "2024-10-25",
+    "steps": 5265,
+    "distance_m": 3789,
+    "calories": 432
+  },
+  {
+    "date": "2024-10-26",
+    "steps": 3862,
+    "distance_m": 2767,
+    "calories": 373
+  },
+  {
+    "date": "2024-10-27",
+    "steps": 12745,
+    "distance_m": 9503,
+    "calories": 824
+  },
+  {
+    "date": "2024-10-28",
+    "steps": 4041,
+    "distance_m": 2909,
+    "calories": 360
+  },
+  {
+    "date": "2024-10-29",
+    "steps": 3916,
+    "distance_m": 2810,
+    "calories": 317
+  },
+  {
+    "date": "2024-10-30",
+    "steps": 5027,
+    "distance_m": 3596,
+    "calories": 416
+  },
+  {
+    "date": "2024-10-31",
+    "steps": 5669,
+    "distance_m": 4075,
+    "calories": 484
+  },
+  {
+    "date": "2024-11-01",
+    "steps": 4159,
+    "distance_m": 2979,
+    "calories": 366
+  },
+  {
+    "date": "2024-11-02",
+    "steps": 4041,
+    "distance_m": 2884,
+    "calories": 387
+  },
+  {
+    "date": "2024-11-03",
+    "steps": 4894,
+    "distance_m": 3520,
+    "calories": 460
+  },
+  {
+    "date": "2024-11-04",
+    "steps": 5420,
+    "distance_m": 3903,
+    "calories": 563
+  },
+  {
+    "date": "2024-11-05",
+    "steps": 7352,
+    "distance_m": 5294,
+    "calories": 527
+  },
+  {
+    "date": "2024-11-06",
+    "steps": 5071,
+    "distance_m": 3653,
+    "calories": 711
+  },
+  {
+    "date": "2024-11-07",
+    "steps": 4169,
+    "distance_m": 2995,
+    "calories": 536,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-08",
+    "steps": 2681,
+    "distance_m": 1908,
+    "calories": 333
+  },
+  {
+    "date": "2024-11-09",
+    "steps": 3810,
+    "distance_m": 2734,
+    "calories": 337,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-10",
+    "steps": 12518,
+    "distance_m": 9353,
+    "calories": 843
+  },
+  {
+    "date": "2024-11-11",
+    "steps": 7466,
+    "distance_m": 5381,
+    "calories": 542,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-12",
+    "steps": 4289,
+    "distance_m": 3085,
+    "calories": 400,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-13",
+    "steps": 3513,
+    "distance_m": 2516,
+    "calories": 331
+  },
+  {
+    "date": "2024-11-14",
+    "steps": 4939,
+    "distance_m": 3505,
+    "calories": 407
+  },
+  {
+    "date": "2024-11-15",
+    "steps": 3166,
+    "distance_m": 2277,
+    "calories": 415
+  },
+  {
+    "date": "2024-11-16",
+    "steps": 4360,
+    "distance_m": 3129,
+    "calories": 415,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-17",
+    "steps": 13608,
+    "distance_m": 10035,
+    "calories": 823,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-18",
+    "steps": 8362,
+    "distance_m": 6019,
+    "calories": 677
+  },
+  {
+    "date": "2024-11-19",
+    "steps": 3860,
+    "distance_m": 2754,
+    "calories": 391
+  },
+  {
+    "date": "2024-11-20",
+    "steps": 3735,
+    "distance_m": 2681,
+    "calories": 302
+  },
+  {
+    "date": "2024-11-21",
+    "steps": 3390,
+    "distance_m": 2439,
+    "calories": 360
+  },
+  {
+    "date": "2024-11-22",
+    "steps": 4970,
+    "distance_m": 3565,
+    "calories": 513
+  },
+  {
+    "date": "2024-11-23",
+    "steps": 4997,
+    "distance_m": 3556,
+    "calories": 528,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-24",
+    "steps": 7258,
+    "distance_m": 5237,
+    "calories": 440,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-25",
+    "steps": 3420,
+    "distance_m": 2453,
+    "calories": 388
+  },
+  {
+    "date": "2024-11-26",
+    "steps": 4081,
+    "distance_m": 2922,
+    "calories": 458,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-27",
+    "steps": 1564,
+    "distance_m": 1128,
+    "calories": 155,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-11-28",
+    "steps": 4489,
+    "distance_m": 3240,
+    "calories": 335
+  },
+  {
+    "date": "2024-11-29",
+    "steps": 4498,
+    "distance_m": 3248,
+    "calories": 396
+  },
+  {
+    "date": "2024-11-30",
+    "steps": 4206,
+    "distance_m": 3018,
+    "calories": 343
+  },
+  {
+    "date": "2024-12-01",
+    "steps": 4285,
+    "distance_m": 3078,
+    "calories": 309,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-02",
+    "steps": 2477,
+    "distance_m": 1765,
+    "calories": 317
+  },
+  {
+    "date": "2024-12-03",
+    "steps": 3463,
+    "distance_m": 2493,
+    "calories": 362,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-04",
+    "steps": 3595,
+    "distance_m": 2590,
+    "calories": 357
+  },
+  {
+    "date": "2024-12-05",
+    "steps": 3271,
+    "distance_m": 2354,
+    "calories": 334
+  },
+  {
+    "date": "2024-12-06",
+    "steps": 4191,
+    "distance_m": 2994,
+    "calories": 372
+  },
+  {
+    "date": "2024-12-07",
+    "steps": 3776,
+    "distance_m": 2727,
+    "calories": 296
+  },
+  {
+    "date": "2024-12-08",
+    "steps": 7880,
+    "distance_m": 5694,
+    "calories": 561,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-09",
+    "steps": 3079,
+    "distance_m": 2216,
+    "calories": 188,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-10",
+    "steps": 2357,
+    "distance_m": 1651,
+    "calories": 307,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-11",
+    "steps": 3661,
+    "distance_m": 2631,
+    "calories": 303
+  },
+  {
+    "date": "2024-12-12",
+    "steps": 3878,
+    "distance_m": 2778,
+    "calories": 423
+  },
+  {
+    "date": "2024-12-13",
+    "steps": 2418,
+    "distance_m": 1729,
+    "calories": 235
+  },
+  {
+    "date": "2024-12-14",
+    "steps": 3268,
+    "distance_m": 2334,
+    "calories": 382
+  },
+  {
+    "date": "2024-12-15",
+    "steps": 2277,
+    "distance_m": 1635,
+    "calories": 287
+  },
+  {
+    "date": "2024-12-16",
+    "steps": 2422,
+    "distance_m": 1724,
+    "calories": 302
+  },
+  {
+    "date": "2024-12-17",
+    "steps": 2007,
+    "distance_m": 1444,
+    "calories": 227
+  },
+  {
+    "date": "2024-12-18",
+    "steps": 3781,
+    "distance_m": 2716,
+    "calories": 286
+  },
+  {
+    "date": "2024-12-19",
+    "steps": 1369,
+    "distance_m": 979,
+    "calories": 226
+  },
+  {
+    "date": "2024-12-20",
+    "steps": 3355,
+    "distance_m": 2423,
+    "calories": 172
+  },
+  {
+    "date": "2024-12-21",
+    "steps": 4314,
+    "distance_m": 3117,
+    "calories": 117,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-22",
+    "steps": 2349,
+    "distance_m": 1642,
+    "calories": 398,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-23",
+    "steps": 3244,
+    "distance_m": 2337,
+    "calories": 463,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-24",
+    "steps": 9096,
+    "distance_m": 6559,
+    "calories": 780,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-25",
+    "steps": 2973,
+    "distance_m": 2106,
+    "calories": 463,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-26",
+    "steps": 2521,
+    "distance_m": 1800,
+    "calories": 578,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-27",
+    "steps": 11343,
+    "distance_m": 8168,
+    "calories": 938,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-28",
+    "steps": 1872,
+    "distance_m": 1336,
+    "calories": 459,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-29",
+    "steps": 16648,
+    "distance_m": 12982,
+    "calories": 1304,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-30",
+    "steps": 1151,
+    "distance_m": 811,
+    "calories": 259,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2024-12-31",
+    "steps": 3238,
+    "distance_m": 2311,
+    "calories": 474,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-01",
+    "steps": 2109,
+    "distance_m": 1512,
+    "calories": 313,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-02",
+    "steps": 2907,
+    "distance_m": 2077,
+    "calories": 386,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-03",
+    "steps": 2908,
+    "distance_m": 2072,
+    "calories": 546,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-04",
+    "steps": 1055,
+    "distance_m": 752,
+    "calories": 256,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-05",
+    "steps": 1708,
+    "distance_m": 1219,
+    "calories": 345,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-06",
+    "steps": 2574,
+    "distance_m": 1852,
+    "calories": 338
+  },
+  {
+    "date": "2025-01-07",
+    "steps": 3200,
+    "distance_m": 2278,
+    "calories": 360
+  },
+  {
+    "date": "2025-01-08",
+    "steps": 3728,
+    "distance_m": 2691,
+    "calories": 422
+  },
+  {
+    "date": "2025-01-09",
+    "steps": 3532,
+    "distance_m": 2527,
+    "calories": 506
+  },
+  {
+    "date": "2025-01-10",
+    "steps": 2995,
+    "distance_m": 2134,
+    "calories": 381
+  },
+  {
+    "date": "2025-01-11",
+    "steps": 1661,
+    "distance_m": 1190,
+    "calories": 213
+  },
+  {
+    "date": "2025-01-12",
+    "steps": 3409,
+    "distance_m": 2461,
+    "calories": 414
+  },
+  {
+    "date": "2025-01-13",
+    "steps": 4733,
+    "distance_m": 3408,
+    "calories": 479
+  },
+  {
+    "date": "2025-01-14",
+    "steps": 3515,
+    "distance_m": 2530,
+    "calories": 366,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-15",
+    "steps": 3437,
+    "distance_m": 2466,
+    "calories": 421
+  },
+  {
+    "date": "2025-01-16",
+    "steps": 4202,
+    "distance_m": 3029,
+    "calories": 386
+  },
+  {
+    "date": "2025-01-17",
+    "steps": 3614,
+    "distance_m": 2608,
+    "calories": 314
+  },
+  {
+    "date": "2025-01-18",
+    "steps": 3735,
+    "distance_m": 2665,
+    "calories": 453
+  },
+  {
+    "date": "2025-01-19",
+    "steps": 3864,
+    "distance_m": 2776,
+    "calories": 376
+  },
+  {
+    "date": "2025-01-20",
+    "steps": 2781,
+    "distance_m": 1983,
+    "calories": 442
+  },
+  {
+    "date": "2025-01-21",
+    "steps": 3846,
+    "distance_m": 2759,
+    "calories": 332,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-01-22",
+    "steps": 3745,
+    "distance_m": 2694,
+    "calories": 447
+  },
+  {
+    "date": "2025-01-23",
+    "steps": 4674,
+    "distance_m": 3353,
+    "calories": 342
+  },
+  {
+    "date": "2025-01-24",
+    "steps": 5712,
+    "distance_m": 4120,
+    "calories": 661
+  },
+  {
+    "date": "2025-01-25",
+    "steps": 3942,
+    "distance_m": 2822,
+    "calories": 391
+  },
+  {
+    "date": "2025-01-26",
+    "steps": 2406,
+    "distance_m": 1734,
+    "calories": 247
+  },
+  {
+    "date": "2025-01-27",
+    "steps": 2735,
+    "distance_m": 1960,
+    "calories": 390
+  },
+  {
+    "date": "2025-01-28",
+    "steps": 3291,
+    "distance_m": 2344,
+    "calories": 269
+  },
+  {
+    "date": "2025-01-29",
+    "steps": 4031,
+    "distance_m": 2900,
+    "calories": 436
+  },
+  {
+    "date": "2025-01-30",
+    "steps": 5418,
+    "distance_m": 3897,
+    "calories": 470
+  },
+  {
+    "date": "2025-01-31",
+    "steps": 4814,
+    "distance_m": 3457,
+    "calories": 414
+  },
+  {
+    "date": "2025-02-01",
+    "steps": 6090,
+    "distance_m": 4358,
+    "calories": 683
+  },
+  {
+    "date": "2025-02-02",
+    "steps": 5342,
+    "distance_m": 3832,
+    "calories": 480
+  },
+  {
+    "date": "2025-02-03",
+    "steps": 4856,
+    "distance_m": 3495,
+    "calories": 586
+  },
+  {
+    "date": "2025-02-04",
+    "steps": 6408,
+    "distance_m": 4599,
+    "calories": 562
+  },
+  {
+    "date": "2025-02-05",
+    "steps": 2632,
+    "distance_m": 1860,
+    "calories": 325,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-02-06",
+    "steps": 3895,
+    "distance_m": 2797,
+    "calories": 381
+  },
+  {
+    "date": "2025-02-07",
+    "steps": 4447,
+    "distance_m": 3212,
+    "calories": 457
+  },
+  {
+    "date": "2025-02-08",
+    "steps": 5182,
+    "distance_m": 3714,
+    "calories": 408
+  },
+  {
+    "date": "2025-02-09",
+    "steps": 4191,
+    "distance_m": 3014,
+    "calories": 464
+  },
+  {
+    "date": "2025-02-10",
+    "steps": 3732,
+    "distance_m": 2680,
+    "calories": 368,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-02-11",
+    "steps": 6130,
+    "distance_m": 4420,
+    "calories": 701
+  },
+  {
+    "date": "2025-02-12",
+    "steps": 3776,
+    "distance_m": 2721,
+    "calories": 404
+  },
+  {
+    "date": "2025-02-13",
+    "steps": 7379,
+    "distance_m": 5314,
+    "calories": 487,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-02-14",
+    "steps": 3744,
+    "distance_m": 2675,
+    "calories": 204
+  },
+  {
+    "date": "2025-02-15",
+    "steps": 4767,
+    "distance_m": 3428,
+    "calories": 450
+  },
+  {
+    "date": "2025-02-16",
+    "steps": 3000,
+    "distance_m": 2161,
+    "calories": 279
+  },
+  {
+    "date": "2025-02-17",
+    "steps": 4672,
+    "distance_m": 3361,
+    "calories": 534
+  },
+  {
+    "date": "2025-02-18",
+    "steps": 4203,
+    "distance_m": 2999,
+    "calories": 373
+  },
+  {
+    "date": "2025-02-19",
+    "steps": 7998,
+    "distance_m": 5755,
+    "calories": 504
+  },
+  {
+    "date": "2025-02-20",
+    "steps": 5194,
+    "distance_m": 3742,
+    "calories": 418
+  },
+  {
+    "date": "2025-02-21",
+    "steps": 3670,
+    "distance_m": 2631,
+    "calories": 298
+  },
+  {
+    "date": "2025-02-22",
+    "steps": 4854,
+    "distance_m": 3478,
+    "calories": 506
+  },
+  {
+    "date": "2025-02-23",
+    "steps": 2541,
+    "distance_m": 1799,
+    "calories": 262
+  },
+  {
+    "date": "2025-02-24",
+    "steps": 7367,
+    "distance_m": 5313,
+    "calories": 576,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-02-25",
+    "steps": 4455,
+    "distance_m": 3193,
+    "calories": 616
+  },
+  {
+    "date": "2025-02-26",
+    "steps": 3991,
+    "distance_m": 2869,
+    "calories": 399,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-02-27",
+    "steps": 1687,
+    "distance_m": 1210,
+    "calories": 192,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-02-28",
+    "steps": 5510,
+    "distance_m": 3957,
+    "calories": 608,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-01",
+    "steps": 3354,
+    "distance_m": 2393,
+    "calories": 337,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-02",
+    "steps": 1610,
+    "distance_m": 1162,
+    "calories": 230,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-03",
+    "steps": 3292,
+    "distance_m": 2374,
+    "calories": 396,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-04",
+    "steps": 2169,
+    "distance_m": 1552,
+    "calories": 290
+  },
+  {
+    "date": "2025-03-05",
+    "steps": 1959,
+    "distance_m": 1393,
+    "calories": 200,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-06",
+    "steps": 3090,
+    "distance_m": 2217,
+    "calories": 360,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-07",
+    "steps": 2611,
+    "distance_m": 1878,
+    "calories": 243,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-08",
+    "steps": 3777,
+    "distance_m": 2717,
+    "calories": 298
+  },
+  {
+    "date": "2025-03-09",
+    "steps": 820,
+    "distance_m": 591,
+    "calories": 79,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-10",
+    "steps": 3747,
+    "distance_m": 2699,
+    "calories": 314,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-11",
+    "steps": 4108,
+    "distance_m": 2944,
+    "calories": 337,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-12",
+    "steps": 1772,
+    "distance_m": 1274,
+    "calories": 138,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-13",
+    "steps": 2436,
+    "distance_m": 1750,
+    "calories": 284
+  },
+  {
+    "date": "2025-03-14",
+    "steps": 2475,
+    "distance_m": 1779,
+    "calories": 293,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-15",
+    "steps": 2613,
+    "distance_m": 1869,
+    "calories": 326,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-16",
+    "steps": 4256,
+    "distance_m": 3053,
+    "calories": 343
+  },
+  {
+    "date": "2025-03-17",
+    "steps": 3948,
+    "distance_m": 2819,
+    "calories": 302,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-18",
+    "steps": 3962,
+    "distance_m": 2827,
+    "calories": 371,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-19",
+    "steps": 2354,
+    "distance_m": 1687,
+    "calories": 239,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-20",
+    "steps": 4306,
+    "distance_m": 3088,
+    "calories": 514,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-21",
+    "steps": 1382,
+    "distance_m": 992,
+    "calories": 185,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-22",
+    "steps": 1073,
+    "distance_m": 770,
+    "calories": 93,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-23",
+    "steps": 1959,
+    "distance_m": 1415,
+    "calories": 240,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-24",
+    "steps": 2168,
+    "distance_m": 1560,
+    "calories": 279,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-25",
+    "steps": 2224,
+    "distance_m": 1582,
+    "calories": 292,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-26",
+    "steps": 1092,
+    "distance_m": 777,
+    "calories": 208,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-27",
+    "steps": 1532,
+    "distance_m": 1092,
+    "calories": 233,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-28",
+    "steps": 1804,
+    "distance_m": 1293,
+    "calories": 250,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-29",
+    "steps": 1884,
+    "distance_m": 1337,
+    "calories": 317,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-30",
+    "steps": 1417,
+    "distance_m": 1015,
+    "calories": 239,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-03-31",
+    "steps": 4664,
+    "distance_m": 3338,
+    "calories": 479,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-01",
+    "steps": 3373,
+    "distance_m": 2418,
+    "calories": 379,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-02",
+    "steps": 2450,
+    "distance_m": 1758,
+    "calories": 533,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-03",
+    "steps": 1595,
+    "distance_m": 1152,
+    "calories": 283,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-04",
+    "steps": 538,
+    "distance_m": 386,
+    "calories": 167,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-05",
+    "steps": 460,
+    "distance_m": 319,
+    "calories": 183,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-06",
+    "steps": 788,
+    "distance_m": 552,
+    "calories": 159,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-07",
+    "steps": 1853,
+    "distance_m": 1295,
+    "calories": 259,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-08",
+    "steps": 908,
+    "distance_m": 656,
+    "calories": 257,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-09",
+    "steps": 4144,
+    "distance_m": 2983,
+    "calories": 464
+  },
+  {
+    "date": "2025-04-10",
+    "steps": 3719,
+    "distance_m": 2673,
+    "calories": 312
+  },
+  {
+    "date": "2025-04-11",
+    "steps": 5833,
+    "distance_m": 4205,
+    "calories": 384
+  },
+  {
+    "date": "2025-04-12",
+    "steps": 2001,
+    "distance_m": 1441,
+    "calories": 234,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-13",
+    "steps": 1144,
+    "distance_m": 826,
+    "calories": 143,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-14",
+    "steps": 3010,
+    "distance_m": 2174,
+    "calories": 274
+  },
+  {
+    "date": "2025-04-15",
+    "steps": 2525,
+    "distance_m": 1785,
+    "calories": 278
+  },
+  {
+    "date": "2025-04-16",
+    "steps": 3241,
+    "distance_m": 2325,
+    "calories": 380,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-17",
+    "steps": 2729,
+    "distance_m": 1969,
+    "calories": 301
+  },
+  {
+    "date": "2025-04-18",
+    "steps": 4269,
+    "distance_m": 3060,
+    "calories": 427,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-19",
+    "steps": 1973,
+    "distance_m": 1398,
+    "calories": 225
+  },
+  {
+    "date": "2025-04-20",
+    "steps": 3399,
+    "distance_m": 2441,
+    "calories": 276
+  },
+  {
+    "date": "2025-04-21",
+    "steps": 3496,
+    "distance_m": 2514,
+    "calories": 310
+  },
+  {
+    "date": "2025-04-22",
+    "steps": 3416,
+    "distance_m": 2451,
+    "calories": 295
+  },
+  {
+    "date": "2025-04-23",
+    "steps": 623,
+    "distance_m": 448,
+    "calories": 103
+  },
+  {
+    "date": "2025-04-24",
+    "steps": 2779,
+    "distance_m": 1981,
+    "calories": 246
+  },
+  {
+    "date": "2025-04-25",
+    "steps": 1852,
+    "distance_m": 1326,
+    "calories": 250
+  },
+  {
+    "date": "2025-04-26",
+    "steps": 2332,
+    "distance_m": 1674,
+    "calories": 330
+  },
+  {
+    "date": "2025-04-27",
+    "steps": 559,
+    "distance_m": 395,
+    "calories": 113,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-28",
+    "steps": 3334,
+    "distance_m": 2402,
+    "calories": 368,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-04-29",
+    "steps": 5465,
+    "distance_m": 3927,
+    "calories": 567
+  },
+  {
+    "date": "2025-04-30",
+    "steps": 1655,
+    "distance_m": 1192,
+    "calories": 247,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-01",
+    "steps": 735,
+    "distance_m": 526,
+    "calories": 128,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-02",
+    "steps": 1370,
+    "distance_m": 978,
+    "calories": 235,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-03",
+    "steps": 1677,
+    "distance_m": 1195,
+    "calories": 255,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-04",
+    "steps": 1394,
+    "distance_m": 1007,
+    "calories": 261,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-05",
+    "steps": 2332,
+    "distance_m": 1656,
+    "calories": 365,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-06",
+    "steps": 2412,
+    "distance_m": 1739,
+    "calories": 346,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-07",
+    "steps": 1894,
+    "distance_m": 1350,
+    "calories": 226,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-08",
+    "steps": 4246,
+    "distance_m": 3054,
+    "calories": 551,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-09",
+    "steps": 1165,
+    "distance_m": 828,
+    "calories": 212,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-10",
+    "steps": 2192,
+    "distance_m": 1564,
+    "calories": 295,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-11",
+    "steps": 1630,
+    "distance_m": 1160,
+    "calories": 202,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-12",
+    "steps": 0,
+    "distance_m": 0,
+    "calories": 0,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-16",
+    "steps": 1988,
+    "distance_m": 1410,
+    "calories": 334,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-17",
+    "steps": 1909,
+    "distance_m": 1370,
+    "calories": 285,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-18",
+    "steps": 13803,
+    "distance_m": 10421,
+    "calories": 680,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-20",
+    "steps": 94,
+    "distance_m": 67,
+    "calories": 61,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-21",
+    "steps": 37,
+    "distance_m": 26,
+    "calories": 0,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-22",
+    "steps": 0,
+    "distance_m": 0,
+    "calories": 0,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-23",
+    "steps": 439,
+    "distance_m": 317,
+    "calories": 150
+  },
+  {
+    "date": "2025-05-24",
+    "steps": 1753,
+    "distance_m": 1260,
+    "calories": 203,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-25",
+    "steps": 1523,
+    "distance_m": 1081,
+    "calories": 219,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-26",
+    "steps": 2421,
+    "distance_m": 1709,
+    "calories": 359,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-27",
+    "steps": 1621,
+    "distance_m": 1160,
+    "calories": 333,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-28",
+    "steps": 1365,
+    "distance_m": 982,
+    "calories": 233,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-29",
+    "steps": 819,
+    "distance_m": 585,
+    "calories": 223,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-05-30",
+    "steps": 1158,
+    "distance_m": 827,
+    "calories": 252
+  },
+  {
+    "date": "2025-05-31",
+    "steps": 991,
+    "distance_m": 712,
+    "calories": 146,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-01",
+    "steps": 1460,
+    "distance_m": 1052,
+    "calories": 263
+  },
+  {
+    "date": "2025-06-02",
+    "steps": 1619,
+    "distance_m": 1152,
+    "calories": 252,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-03",
+    "steps": 840,
+    "distance_m": 602,
+    "calories": 107,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-04",
+    "steps": 2604,
+    "distance_m": 1853,
+    "calories": 384,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-05",
+    "steps": 968,
+    "distance_m": 681,
+    "calories": 216,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-06",
+    "steps": 5021,
+    "distance_m": 3605,
+    "calories": 526
+  },
+  {
+    "date": "2025-06-07",
+    "steps": 1462,
+    "distance_m": 1053,
+    "calories": 240,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-08",
+    "steps": 1835,
+    "distance_m": 1295,
+    "calories": 195,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-09",
+    "steps": 4428,
+    "distance_m": 3158,
+    "calories": 484,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-10",
+    "steps": 2324,
+    "distance_m": 1675,
+    "calories": 306,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-11",
+    "steps": 4737,
+    "distance_m": 3379,
+    "calories": 496,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-12",
+    "steps": 2770,
+    "distance_m": 1995,
+    "calories": 405,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-13",
+    "steps": 1424,
+    "distance_m": 1004,
+    "calories": 275,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-14",
+    "steps": 0,
+    "distance_m": 0,
+    "calories": 22,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-15",
+    "steps": 576,
+    "distance_m": 412,
+    "calories": 102,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-16",
+    "steps": 2420,
+    "distance_m": 1740,
+    "calories": 274,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-17",
+    "steps": 3031,
+    "distance_m": 2143,
+    "calories": 457
+  },
+  {
+    "date": "2025-06-18",
+    "steps": 1847,
+    "distance_m": 1323,
+    "calories": 283,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-19",
+    "steps": 3186,
+    "distance_m": 2274,
+    "calories": 361,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-20",
+    "steps": 1917,
+    "distance_m": 1385,
+    "calories": 200,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-21",
+    "steps": 3375,
+    "distance_m": 2434,
+    "calories": 361,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-22",
+    "steps": 2094,
+    "distance_m": 1510,
+    "calories": 298,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-23",
+    "steps": 1512,
+    "distance_m": 1085,
+    "calories": 212,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-24",
+    "steps": 2071,
+    "distance_m": 1486,
+    "calories": 285,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-25",
+    "steps": 2067,
+    "distance_m": 1493,
+    "calories": 268,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-26",
+    "steps": 2175,
+    "distance_m": 1561,
+    "calories": 296,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-27",
+    "steps": 3375,
+    "distance_m": 2428,
+    "calories": 326,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-28",
+    "steps": 1881,
+    "distance_m": 1353,
+    "calories": 220,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-29",
+    "steps": 98,
+    "distance_m": 62,
+    "calories": 75,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-06-30",
+    "steps": 2184,
+    "distance_m": 1569,
+    "calories": 296,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-01",
+    "steps": 487,
+    "distance_m": 351,
+    "calories": 129,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-02",
+    "steps": 739,
+    "distance_m": 533,
+    "calories": 71,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-04",
+    "steps": 14,
+    "distance_m": 9,
+    "calories": 5,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-05",
+    "steps": 1667,
+    "distance_m": 1204,
+    "calories": 165,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-06",
+    "steps": 8729,
+    "distance_m": 6306,
+    "calories": 504,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-07",
+    "steps": 0,
+    "distance_m": 0,
+    "calories": 10,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-08",
+    "steps": 342,
+    "distance_m": 240,
+    "calories": 68,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-09",
+    "steps": 1734,
+    "distance_m": 1242,
+    "calories": 126,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-07-10",
+    "steps": 0,
+    "distance_m": 0,
+    "calories": 2,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-01",
+    "steps": 1631,
+    "distance_m": 1176,
+    "calories": 305,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-02",
+    "steps": 1350,
+    "distance_m": 971,
+    "calories": 333,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-03",
+    "steps": 3491,
+    "distance_m": 2483,
+    "calories": 604,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-04",
+    "steps": 6887,
+    "distance_m": 4944,
+    "calories": 491,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-05",
+    "steps": 10268,
+    "distance_m": 7385,
+    "calories": 596,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-06",
+    "steps": 5364,
+    "distance_m": 3847,
+    "calories": 492,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-07",
+    "steps": 625,
+    "distance_m": 429,
+    "calories": 37,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-08",
+    "steps": 0,
+    "distance_m": 0,
+    "calories": 1,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-10",
+    "steps": 93,
+    "distance_m": 67,
+    "calories": 32,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-11",
+    "steps": 4786,
+    "distance_m": 3436,
+    "calories": 362,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-12",
+    "steps": 2129,
+    "distance_m": 1514,
+    "calories": 309,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-13",
+    "steps": 6064,
+    "distance_m": 4363,
+    "calories": 345,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-14",
+    "steps": 2893,
+    "distance_m": 2071,
+    "calories": 293,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-15",
+    "steps": 4235,
+    "distance_m": 3044,
+    "calories": 258,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-16",
+    "steps": 2058,
+    "distance_m": 1468,
+    "calories": 294,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-17",
+    "steps": 3521,
+    "distance_m": 2532,
+    "calories": 274,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-18",
+    "steps": 1384,
+    "distance_m": 994,
+    "calories": 280,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-19",
+    "steps": 4267,
+    "distance_m": 3073,
+    "calories": 325,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-20",
+    "steps": 5262,
+    "distance_m": 3793,
+    "calories": 345,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-21",
+    "steps": 2192,
+    "distance_m": 1531,
+    "calories": 344,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-22",
+    "steps": 3837,
+    "distance_m": 2757,
+    "calories": 333,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-23",
+    "steps": 386,
+    "distance_m": 270,
+    "calories": 151,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-24",
+    "steps": 6210,
+    "distance_m": 4471,
+    "calories": 487,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-25",
+    "steps": 5578,
+    "distance_m": 4020,
+    "calories": 345,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-26",
+    "steps": 649,
+    "distance_m": 458,
+    "calories": 209,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-27",
+    "steps": 171,
+    "distance_m": 122,
+    "calories": 141,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-28",
+    "steps": 3664,
+    "distance_m": 2642,
+    "calories": 424,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-29",
+    "steps": 3942,
+    "distance_m": 2839,
+    "calories": 271,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-30",
+    "steps": 5018,
+    "distance_m": 3614,
+    "calories": 354,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-08-31",
+    "steps": 767,
+    "distance_m": 551,
+    "calories": 200,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-01",
+    "steps": 1073,
+    "distance_m": 748,
+    "calories": 275,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-02",
+    "steps": 1000,
+    "distance_m": 703,
+    "calories": 232,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-03",
+    "steps": 921,
+    "distance_m": 658,
+    "calories": 221,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-04",
+    "steps": 2441,
+    "distance_m": 1752,
+    "calories": 321,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-05",
+    "steps": 6050,
+    "distance_m": 4371,
+    "calories": 384,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-06",
+    "steps": 4515,
+    "distance_m": 3255,
+    "calories": 282,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-07",
+    "steps": 980,
+    "distance_m": 701,
+    "calories": 197,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-08",
+    "steps": 5802,
+    "distance_m": 4175,
+    "calories": 357,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-09",
+    "steps": 4865,
+    "distance_m": 3510,
+    "calories": 315,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-10",
+    "steps": 4170,
+    "distance_m": 3001,
+    "calories": 369,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-11",
+    "steps": 2446,
+    "distance_m": 1766,
+    "calories": 344,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-12",
+    "steps": 557,
+    "distance_m": 402,
+    "calories": 79,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-13",
+    "steps": 7549,
+    "distance_m": 5439,
+    "calories": 486,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-14",
+    "steps": 1199,
+    "distance_m": 862,
+    "calories": 215,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-15",
+    "steps": 8341,
+    "distance_m": 5992,
+    "calories": 547,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-16",
+    "steps": 4627,
+    "distance_m": 3328,
+    "calories": 372,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  },
+  {
+    "date": "2025-09-17",
+    "steps": 7458,
+    "distance_m": 5383,
+    "calories": 392,
+    "avg_stress": null,
+    "max_stress": null,
+    "min_stress": null
+  }
+]
